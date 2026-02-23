@@ -1,0 +1,38 @@
+{
+  "agent_name": "Content Ideation Agent",
+  "agent_id": "699c3244a51495c7398a1184",
+  "description": "Synthesizes trend and competitor data into brand-aligned content ideas, each with suggested format, engagement/virality score, campaign tie-in, and competitor differentiation angle",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "ideas": [
+      {
+        "title": "string",
+        "description": "string",
+        "suggested_format": "string",
+        "engagement_score": "number",
+        "campaign_tie_in": "string",
+        "competitor_angle": "string",
+        "platforms": ["string"],
+        "priority": "string"
+      }
+    ],
+    "generation_summary": "string"
+  },
+  "example_response": {
+    "ideas": [
+      {
+        "title": "sample string",
+        "description": "sample string",
+        "suggested_format": "sample string",
+        "engagement_score": 0,
+        "campaign_tie_in": "sample string",
+        "competitor_angle": "sample string",
+        "platforms": ["sample string"],
+        "priority": "sample string"
+      }
+    ],
+    "generation_summary": "sample string"
+  }
+}

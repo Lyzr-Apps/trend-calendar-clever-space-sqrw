@@ -1,0 +1,56 @@
+{
+  "agent_name": "Calendar Organizer Agent",
+  "agent_id": "699c32654cf62e98cbb061a4",
+  "description": "Takes user-selected content ideas and organizes them into a structured weekly/monthly content calendar with optimal posting days, times, and platform-specific scheduling recommendations",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "calendar_summary": "string",
+    "scheduled_entries": [
+      {
+        "idea_title": "string",
+        "scheduled_date": "string",
+        "scheduled_time": "string",
+        "platform": "string",
+        "format": "string",
+        "engagement_score": "number",
+        "posting_notes": "string"
+      }
+    ],
+    "weekly_breakdown": [
+      {
+        "day": "string",
+        "content_count": "number",
+        "formats": [
+          "string"
+        ]
+      }
+    ],
+    "optimization_notes": "string"
+  },
+  "example_response": {
+    "calendar_summary": "sample string",
+    "scheduled_entries": [
+      {
+        "idea_title": "sample string",
+        "scheduled_date": "sample string",
+        "scheduled_time": "sample string",
+        "platform": "sample string",
+        "format": "sample string",
+        "engagement_score": 0,
+        "posting_notes": "sample string"
+      }
+    ],
+    "weekly_breakdown": [
+      {
+        "day": "sample string",
+        "content_count": 0,
+        "formats": [
+          "sample string"
+        ]
+      }
+    ],
+    "optimization_notes": "sample string"
+  }
+}

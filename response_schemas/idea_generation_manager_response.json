@@ -1,0 +1,48 @@
+{
+  "agent_name": "Idea Generation Manager",
+  "agent_id": "699c326490e0b7e238664e8e",
+  "description": "Coordinates trend research, competitor analysis, and content ideation sub-agents; aggregates results into a ranked, scored list of content ideas with format recommendations and campaign alignment",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "executive_summary": "string",
+    "trends_summary": "string",
+    "competitor_insights": "string",
+    "ideas": [
+      {
+        "title": "string",
+        "description": "string",
+        "suggested_format": "string",
+        "engagement_score": "number",
+        "campaign_tie_in": "string",
+        "competitor_angle": "string",
+        "platforms": [
+          "string"
+        ],
+        "priority": "string"
+      }
+    ],
+    "total_ideas": "number"
+  },
+  "example_response": {
+    "executive_summary": "sample string",
+    "trends_summary": "sample string",
+    "competitor_insights": "sample string",
+    "ideas": [
+      {
+        "title": "sample string",
+        "description": "sample string",
+        "suggested_format": "sample string",
+        "engagement_score": 0,
+        "campaign_tie_in": "sample string",
+        "competitor_angle": "sample string",
+        "platforms": [
+          "sample string"
+        ],
+        "priority": "sample string"
+      }
+    ],
+    "total_ideas": 0
+  }
+}

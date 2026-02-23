@@ -1,0 +1,34 @@
+{
+  "agent_name": "Trend Research Agent",
+  "agent_id": "699c324396978b704a8e8f70",
+  "description": "Scans the web for trending topics, hashtags, and viral content relevant to the user's industry, audience, and active campaigns",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "trends": [
+      {
+        "trend_name": "string",
+        "description": "string",
+        "relevance_score": "number",
+        "platforms": ["string"],
+        "estimated_lifespan": "string",
+        "content_angle": "string"
+      }
+    ],
+    "summary": "string"
+  },
+  "example_response": {
+    "trends": [
+      {
+        "trend_name": "sample string",
+        "description": "sample string",
+        "relevance_score": 0,
+        "platforms": ["sample string"],
+        "estimated_lifespan": "sample string",
+        "content_angle": "sample string"
+      }
+    ],
+    "summary": "sample string"
+  }
+}

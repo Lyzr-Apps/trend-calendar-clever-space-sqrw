@@ -1,0 +1,14 @@
+ContentPulse - AI Social Media Strategy & Calendar Agent
+Build completed: 2026-02-23
+
+Agents Created:
+- Trend Research Agent: 699c324396978b704a8e8f70
+- Competitor Analysis Agent: 699c324459d70a5970373cbf
+- Content Ideation Agent: 699c3244a51495c7398a1184
+- Idea Generation Manager: 699c326490e0b7e238664e8e
+- Calendar Organizer Agent: 699c32654cf62e98cbb061a4
+
+UI: app/page.tsx (1646 lines)
+Workflow: workflow.json
+State: workflow_state.json
+Schemas: response_schemas/*.json

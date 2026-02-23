@@ -1,0 +1,32 @@
+{
+  "agent_name": "Competitor Analysis Agent",
+  "agent_id": "699c324459d70a5970373cbf",
+  "description": "Researches competitor social media activity, identifies content gaps, successful formats, and angles the user can differentiate on",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "competitor_analyses": [
+      {
+        "competitor_name": "string",
+        "top_themes": ["string"],
+        "content_gaps": ["string"],
+        "differentiation_angles": ["string"],
+        "successful_formats": ["string"]
+      }
+    ],
+    "overall_opportunities": "string"
+  },
+  "example_response": {
+    "competitor_analyses": [
+      {
+        "competitor_name": "sample string",
+        "top_themes": ["sample string"],
+        "content_gaps": ["sample string"],
+        "differentiation_angles": ["sample string"],
+        "successful_formats": ["sample string"]
+      }
+    ],
+    "overall_opportunities": "sample string"
+  }
+}

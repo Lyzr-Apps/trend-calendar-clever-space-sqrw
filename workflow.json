@@ -1,0 +1,132 @@
+{
+  "workflow_name": "ContentPulse",
+  "description": "AI-powered content ideation and planning tool with manager-subagent pattern for idea generation and independent calendar organization",
+  "pattern": "Manager-Subagent + Independent Agent (Hybrid)",
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "User Input",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "idea_generation_manager",
+      "type": "Agent",
+      "label": "Idea Generation Manager",
+      "nodeCategory": "agent",
+      "agent_id": "699c326490e0b7e238664e8e",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "is_manager": true
+    },
+    {
+      "id": "trend_research_agent",
+      "type": "Agent",
+      "label": "Trend Research Agent",
+      "nodeCategory": "agent",
+      "agent_id": "699c324396978b704a8e8f70",
+      "provider": "perplexity",
+      "model": "sonar-pro",
+      "is_subagent": true,
+      "parent_manager": "699c326490e0b7e238664e8e"
+    },
+    {
+      "id": "competitor_analysis_agent",
+      "type": "Agent",
+      "label": "Competitor Analysis Agent",
+      "nodeCategory": "agent",
+      "agent_id": "699c324459d70a5970373cbf",
+      "provider": "perplexity",
+      "model": "sonar-pro",
+      "is_subagent": true,
+      "parent_manager": "699c326490e0b7e238664e8e"
+    },
+    {
+      "id": "content_ideation_agent",
+      "type": "Agent",
+      "label": "Content Ideation Agent",
+      "nodeCategory": "agent",
+      "agent_id": "699c3244a51495c7398a1184",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "is_subagent": true,
+      "parent_manager": "699c326490e0b7e238664e8e"
+    },
+    {
+      "id": "calendar_organizer_agent",
+      "type": "Agent",
+      "label": "Calendar Organizer Agent",
+      "nodeCategory": "agent",
+      "agent_id": "699c32654cf62e98cbb061a4",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "is_independent": true
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Output",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    {"source": "input_node", "target": "idea_generation_manager"},
+    {"source": "idea_generation_manager", "target": "trend_research_agent"},
+    {"source": "idea_generation_manager", "target": "competitor_analysis_agent"},
+    {"source": "idea_generation_manager", "target": "content_ideation_agent"},
+    {"source": "input_node", "target": "calendar_organizer_agent"},
+    {"source": "calendar_organizer_agent", "target": "output_node"}
+  ],
+  "agents": {
+    "trend_research_agent": {
+      "agent_id": "699c324396978b704a8e8f70",
+      "name": "Trend Research Agent",
+      "type": "sub-agent",
+      "provider": "perplexity",
+      "model": "sonar-pro",
+      "temperature": 0.2,
+      "top_p": 1
+    },
+    "competitor_analysis_agent": {
+      "agent_id": "699c324459d70a5970373cbf",
+      "name": "Competitor Analysis Agent",
+      "type": "sub-agent",
+      "provider": "perplexity",
+      "model": "sonar-pro",
+      "temperature": 0.2,
+      "top_p": 1
+    },
+    "content_ideation_agent": {
+      "agent_id": "699c3244a51495c7398a1184",
+      "name": "Content Ideation Agent",
+      "type": "sub-agent",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "temperature": 0.7,
+      "top_p": 0.95
+    },
+    "idea_generation_manager": {
+      "agent_id": "699c326490e0b7e238664e8e",
+      "name": "Idea Generation Manager",
+      "type": "manager",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "temperature": 0.3,
+      "top_p": 1,
+      "managed_agents": [
+        "699c324396978b704a8e8f70",
+        "699c324459d70a5970373cbf",
+        "699c3244a51495c7398a1184"
+      ]
+    },
+    "calendar_organizer_agent": {
+      "agent_id": "699c32654cf62e98cbb061a4",
+      "name": "Calendar Organizer Agent",
+      "type": "independent",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "temperature": 0.5,
+      "top_p": 0.9
+    }
+  }
+}
